@@ -61,7 +61,7 @@ I ship systems that stay maintainable, not demos that look good for a week.
 </tr>
 </table>
 
-**[BigQuery cross-check](https://cbyterun.github.io/onchain-sql-research/#bigquery)** · Of 125 pools missing from the final snapshot, 51 still appeared in PumpSwap instructions in the preceding 23 complete UTC hours. A missing snapshot alone cannot establish that liquidity disappeared. [Inspect the GoogleSQL](https://github.com/cByteRun/onchain-sql-research/blob/main/bigquery.sql).
+**[BigQuery cross-check](https://cbyterun.github.io/onchain-sql-research/#bigquery)** · Of 125 pools missing from the final snapshot, 51 still appeared in PumpSwap instructions in the preceding 23 complete UTC hours. A missing snapshot alone cannot establish that liquidity disappeared. [Looker Studio report ↗](https://datastudio.google.com/reporting/8680ac7d-f9a7-4a8f-a09d-bea35f9829fa/page/PW7FG) · [Inspect the GoogleSQL](https://github.com/cByteRun/onchain-sql-research/blob/main/bigquery.sql).
 
 ---
 
