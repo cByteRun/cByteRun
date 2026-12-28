@@ -46,9 +46,10 @@ I ship systems that stay maintainable, not demos that look good for a week.
 <td width="50%" valign="top">
 <a href="https://cbyterun.github.io/onchain-sql-research/"><img src="assets/sql.png" alt="SQL research: did pool reserves recover?" /></a>
 <h4><a href="https://github.com/cByteRun/onchain-sql-research">On-chain SQL research</a> · Did reserves recover?</h4>
-<p>A cohort study of 157 PumpSwap pools over 48 hours, written in SQL and reproducible without an API key.</p>
-<p><b>Result:</b> the apparent recovery disappears once you compare the same 27 pools throughout.</p>
-<p><a href="https://cbyterun.github.io/onchain-sql-research/">Dashboard</a> · <a href="https://github.com/cByteRun/onchain-sql-research/blob/main/cohort.sql">SQL</a> · <a href="https://github.com/cByteRun/onchain-sql-research/blob/main/dune.sql">DuneSQL draft</a></p>
+<p>I tracked 157 PumpSwap pools over 48 hours in DuckDB and checked the results independently in SQLite.</p>
+<p><b>Result:</b> from 24h to 48h, the median reserve change rose 1.34 percentage points across available matches but fell 4.98 points for the same 27 pools.</p>
+<p><a href="https://cbyterun.github.io/onchain-sql-research/"><img src="https://img.shields.io/badge/Compare_both_cohorts-08725C?style=for-the-badge" alt="Compare both cohorts" /></a></p>
+<p><a href="https://cbyterun.github.io/onchain-sql-research/#query">View SQL</a> · <a href="https://github.com/cByteRun/onchain-sql-research/blob/main/observations.csv">CSV</a> · <a href="https://github.com/cByteRun/onchain-sql-research#reproduce-the-result">Reproduce</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://recorda-solana.vercel.app/"><img src="assets/recorda.png" alt="Recorda: bond servicing on Solana" /></a>
@@ -60,7 +61,7 @@ I ship systems that stay maintainable, not demos that look good for a week.
 </tr>
 </table>
 
-**Learning in public:** I'm going deeper into DeFi research now. Next up is running the DuneSQL query and publishing it as a Dune dashboard.
+**Research note** · Only 32 of the 157 pools appeared in the final snapshot. Missing observations count toward the coverage gap and stay out of the median.
 
 ---
 
