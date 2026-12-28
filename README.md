@@ -61,7 +61,7 @@ I ship systems that stay maintainable, not demos that look good for a week.
 </tr>
 </table>
 
-**Research note** · Only 32 of the 157 pools appeared in the final snapshot. Missing observations count toward the coverage gap and stay out of the median.
+**[BigQuery cross-check](https://cbyterun.github.io/onchain-sql-research/#bigquery)** · Of 125 pools missing from the final snapshot, 51 still appeared in PumpSwap instructions in the preceding 23 complete UTC hours. A missing snapshot alone cannot establish that liquidity disappeared. [Inspect the GoogleSQL](https://github.com/cByteRun/onchain-sql-research/blob/main/bigquery.sql).
 
 ---
 
